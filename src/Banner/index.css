@@ -1,0 +1,16 @@
+.bannerimg-cont{
+    height:85vh;
+    width: 100%;
+
+}
+
+
+.bannerimage{
+    height: 100%;
+    width: 100%;
+    background-size: fit-content;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+
+}
